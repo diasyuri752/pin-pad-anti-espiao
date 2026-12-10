@@ -173,7 +173,7 @@ delay(250);
 
 
 
-// Já veio pronto
+//Irá mudar após calibração do touchscreen
 
 TSPoint waitTouch() {
 
